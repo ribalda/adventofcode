@@ -3,7 +3,7 @@ from itertools import count
 
 
 def count_corners_pos(forest, pos, ispart1):
-    if ispart1 and forest[pos] != '#':
+    if ispart1 and forest[pos] != "#":
         return 0
 
     out = 0
